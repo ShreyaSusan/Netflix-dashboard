@@ -1,0 +1,13 @@
+{
+  "total_movies": 6126,
+  "year_range": [
+    1942,
+    2021
+  ],
+  "top_genre": "International Movies",
+  "top_rating": "TV-MA",
+  "peak_year": 2018,
+  "peak_year_count": 767,
+  "longest_movie": "Black Mirror: Bandersnatch",
+  "longest_min": 312
+}
