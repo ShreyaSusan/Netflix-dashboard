@@ -16,8 +16,7 @@ Netflix's public title catalog contains rich metadata — genres, ratings, relea
 |-------|-------|
 | **Data Cleaning** | Python, pandas |
 | **Visualisation** | matplotlib, seaborn |
-| **Frontend** | HTML5, CSS3, Vanilla JS |
-| **Fonts** | Google Fonts (Playfair Display, DM Sans, DM Mono) |
+| **Frontend** | HTML5, CSS3, JavaScript |
 
 ---
 
@@ -40,18 +39,18 @@ Netflix's public title catalog contains rich metadata — genres, ratings, relea
 ```
 /project
 ├── data/
-│   └── netflix_titles.csv      # Source dataset (Kaggle)
+│   └── netflix_titles.csv      
 ├── images/
 │   ├── chart1_movies_per_year.png
 │   ├── chart2_top_genres.png
 │   ├── chart3_ratings_distribution.png
 │   ├── chart4_top10_longest.png
 │   ├── chart5_avg_duration_genre.png
-│   └── insights.json           # Key stats for the frontend
-├── analysis.py                 # Data cleaning + chart generation
-├── index.html                  # Dashboard UI
-├── style.css                   # Styling
-├── script.js                   # Animations + dynamic data binding
+│   └── insights.json           
+├── analysis.py                 
+├── index.html                 
+├── style.css                   
+├── script.js                   
 └── README.md
 ```
 
