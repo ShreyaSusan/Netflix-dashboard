@@ -6,6 +6,7 @@ A clean, data-driven web dashboard that explores **6,126 Netflix movies** spanni
 ##  Live Demo
 
 🔗 https://shreyasusan.github.io/Netflix-dashboard/
+
 ---
 ## Problem Statement
 
