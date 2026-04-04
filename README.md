@@ -3,7 +3,10 @@
 A clean, data-driven web dashboard that explores **6,126 Netflix movies** spanning nearly 80 years of cinema. Built as a portfolio project to demonstrate Python data analysis and frontend development skills.
 
 ---
+##  Live Demo
 
+🔗 https://shreyasusan.github.io/Netflix-dashboard/
+---
 ## Problem Statement
 
 Netflix's public title catalog contains rich metadata — genres, ratings, release years, durations — but no built-in analytics view. This project transforms that raw CSV into a visual story: **When did Netflix's library explode? What does its audience actually watch? Which genres dominate?**
